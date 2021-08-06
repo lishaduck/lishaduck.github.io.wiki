@@ -1,1 +1,1 @@
-Welcome to the lishaduck.github.io wiki!
+Welcome to the KhanStuff on lishaduck.github.io wiki!
